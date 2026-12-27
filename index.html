@@ -91,13 +91,13 @@ footer{color:var(--paper);text-align:center}footer p{margin:16px auto 28px;font-
 @media(max-width:860px){.play{grid-template:"hello" "board" "turn"/minmax(0,1fr)}.board{width:100%;max-width:560px}.card{max-width:560px;min-height:140px}.two,.toy{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.hand{grid-template-columns:minmax(0,1fr)}.job{min-height:0}.job>svg{margin:4px 0 0;width:64px;height:64px}.board{border-radius:24px}.me{border-radius:18px}.play{gap:22px}nav{gap:0 16px;font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@page{margin:16mm}
+@page{margin:13mm 16mm}
 @media print{
  *{background:none!important;color:#000!important;box-shadow:none!important}
- body{font-size:11pt;line-height:1.4}nav,.turn,.grid,#box,.btn,.job>svg,.pub>svg,footer h2{display:none!important}
- .hero,.band{padding:0 0 14pt}.play{grid-template:"hello board"/1fr 92pt;margin:0}.board{padding:0;width:92pt;height:92pt}.me{inset:0;border:0;border-radius:50%}
+ body{font-size:10pt;line-height:1.35}nav,.turn,.grid,#box,.btn,.job>svg,.pub>svg,footer h2{display:none!important}
+ .hero,.band{padding:0 0 10pt}#about h3{margin-top:8pt!important}.play{grid-template:"hello board"/1fr 92pt;margin:0}.board{padding:0;width:92pt;height:92pt}.me{inset:0;border:0;border-radius:50%}
  h1{font-size:36pt}h2{font-size:18pt}h3{font-size:13pt}.hello p,.lead,footer p{font-size:11.5pt;margin-top:6pt}
- .toks{gap:2pt 14pt;margin:6pt 0 10pt}.toks li{padding:0}.lang li{padding:3pt 0;border-color:#bbb}.pip i{width:8pt;height:8pt;border:1pt solid #000}.pip .f{background:#000!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .toks{gap:2pt 14pt;margin:6pt 0 10pt}.toks li{padding:0}.lang{margin-top:4pt}.lang li{padding:2pt 0;border-bottom:1pt solid #bbb}.lang small{font-size:9.5pt}.pip{display:none}
  .hand{grid-template-columns:1fr 1fr;gap:10pt 24pt;margin-top:8pt}.job,.job:nth-child(n){transform:none;border:0;padding:0;min-height:0;break-inside:avoid}.job h3{margin:0}.job p{margin-top:2pt}
  .two{grid-template-columns:1.25fr 1fr;gap:24pt}.st{margin-top:8pt}.st li{padding:6pt 0;border-top:1pt solid #bbb}.pub{border:0;padding:0}
  footer{text-align:left}footer p{margin:0}.pr{display:block}
